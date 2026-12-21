@@ -1,46 +1,36 @@
 ---
-title: Homepage example
-description: This is a homapage example for a Canopy IIIF project template.
-image: https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-df58661ce7d5/950,520,7100,4740/!1200,630/0/default.jpg
+title: "Charting Texas"
+description: "This exhibition features maps and books, documenting several centuries of exploration and political competition for one specific area of North America — Texas. With advancements in geographic knowledge, surveying techniques, and printing technology, one can begin to see Texas taking its now familiar form from the earliest depictions in the 16th Century."
+image: https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2/1701,160,8810,6607/800,600/0/default.jpg
+referencedManifests:
+  - https://digitalcollections.library.tamu.edu/do/420122a2-1c03-47ed-967b-edacdea7821e/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/424be433-43ed-4adf-99eb-2d0fdda99610/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/422556fa-87d8-4dbd-8968-489ceff3b7f2/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/f19d961b-c92a-4633-a144-c94df15c1ed5/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/72f373a0-43a7-49a2-8b5f-d36a4b475b52/metadata/iiifmanifest/default.jsonld
 ---
 
-<Interstitials.Hero
-  headline="Use this Canopy IIIF template to create a new digital project"
-  description="This starter is yours to configure, add context to, and publish a collection that fits your project."
-  background="theme"
-  random={true}
+<LandingHero
+  image="https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2/3239,2321,6148,1550/1800,/0/default.jpg"
+  imageAlt="Detail of Colton's Texas"
+  headline="Charting Texas"
+  description="A History of the State Through Maps"
   links={[
-    {
-      href: "/about/get-started",
-      title: "Get Started",
-      type: "primary",
-    },
-    {
-      href: "https://nulib-ds.github.io/canopy/docs/",
-      title: "Read documentation",
-      type: "secondary",
-    },
+    { href: "/about/exhibit-introduction", title: "Read the introduction", type: "primary" },
+    { href: "/browse", title: "Browse the exhibit", type: "secondary" },
   ]}
 />
 
 <Container>
 
-## Getting started
+## Preface
 
-Canopy IIIF is an open-source static site generator designed for IIIF collections. This template is ready for your collection, context, and publishing.
+This exhibition features maps and books, documenting several centuries of exploration and political competition for one specific area of North America — Texas. With advancements in geographic knowledge, surveying techniques, and printing technology, one can begin to see Texas taking its now familiar form from the earliest depictions in the 16th Century.
 
-### Point to your collection
+<Slideshow label="Maps from the exhibit" />
 
-- Open `canopy.yml` and set `collection` to the IIIF Collection you want to feature.
-- Review `metadata` and `featured` entries—adjust them to suit the facets and works you want to highlight.
+## Featured Areas
 
-### Tune layouts and pages
-
-- Customize `content/index.mdx`, `content/about/`, and add new folders under `content/` for exhibits or guides.
-- Modify `content/works/_layout.mdx` to control how individual manifests render.
-- Update `content/_app.mdx` to adjust site-wide structure.
-- Browse the component catalog and usage patterns in the docs to extend the narrative beyond default manifests.
-
-<RelatedItems top={3} />
+<ExhibitCards features={["shape-of-texas", "immigration-and-land-grants", "early-maps-and-print", "tools-techniques-and-methods"]} />
 
 </Container>

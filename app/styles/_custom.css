@@ -454,3 +454,169 @@
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
+
+/* ── Exhibit figures, section cards, and curator notes ── */
+.exhibit-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.5rem;
+  margin: 1.75rem 0;
+}
+
+.exhibit-items--browse {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+}
+
+.exhibit-item {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.exhibit-item figure {
+  margin: 0;
+}
+
+.exhibit-item img {
+  display: block;
+  width: 100%;
+  height: 18rem;
+  object-fit: contain;
+  background: var(--color-gray-100);
+}
+
+.exhibit-item figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.exhibit-item:hover figcaption,
+.exhibit-item:focus-visible figcaption {
+  color: var(--color-tamu-maroon);
+  text-decoration: underline;
+}
+
+.exhibit-item__date {
+  display: block;
+  color: var(--color-gray-700);
+}
+
+.exhibit-aside {
+  display: grid;
+  gap: 1.5rem;
+  margin: 1.75rem 0;
+}
+
+.exhibit-aside__text > :first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 769px) {
+  .exhibit-aside {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.25rem;
+  }
+
+  .exhibit-aside--right .exhibit-aside__items {
+    order: 2;
+  }
+}
+
+.exhibit-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1.25rem;
+  margin: 1.75rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exhibit-cards > li {
+  max-width: 26rem;
+  margin: 0;
+}
+
+.exhibit-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.exhibit-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.exhibit-card__caption {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 1rem;
+  background: rgba(80, 0, 0, 0.88);
+  color: #ffffff;
+}
+
+.exhibit-card:hover .exhibit-card__caption,
+.exhibit-card:focus-visible .exhibit-card__caption {
+  background: #500000;
+  text-decoration: underline;
+}
+
+.exhibit-card__title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.exhibit-card__count {
+  font-size: 0.8rem;
+}
+
+.exhibit-note {
+  margin-bottom: 1.5rem;
+}
+
+.exhibit-note p {
+  margin: 0 0 1rem;
+  line-height: 1.6;
+}
+
+/* ── Footer columns: stacked on phones, three across on wider screens ── */
+@media (min-width: 769px) {
+  .tamu-footer__grid {
+    grid-template-columns: 1fr 2fr 1fr;
+  }
+}
+
+/* ── Header search on desktop ──
+ * AUX only shows this form in the mobile menu, but it is the site's only
+ * keyword search input, so keep it beside the main nav links as well.
+ */
+@media (min-width: 769px) {
+  .aux-chrome .main-nav.main-nav--college {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .aux-chrome .main-nav.main-nav--college .aux-chrome__search {
+    display: block;
+    flex: 0 1 22rem;
+    margin: 0 1rem 0 0;
+    padding: 0;
+  }
+}
+
+@media (min-width: 769px) {
+  .aux-chrome .main-nav.main-nav--college .main-nav__links {
+    margin-inline: 0;
+  }
+}

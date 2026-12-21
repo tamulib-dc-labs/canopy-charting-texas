@@ -20,6 +20,16 @@ Set the site title only in `canopy.yml` (`title`) and the header menu only in `c
 
 `<Slideshow label="..." />` (from `app/components/Slideshow.tsx`) renders an inline carousel of the manifests a page references. Use it on any MDX page whose frontmatter lists `referencedManifests`; the `label` names the carousel for screen readers.
 
+### Exhibit content
+
+`app/data/exhibit.json` holds what the Spotlight exhibit had and the IIIF manifests do not: full item titles, curator abstracts, browse categories, and which page image represents each item. Items are keyed by the UUID in their manifest URL. Three components read it:
+
+- `<ExhibitItems items={["<uuid>"]} />` shows items as linked figures. Add `side="left"` or `side="right"` to float one beside text, or use `browse="<category>"` to show a whole category.
+- `<ExhibitCards features={[...]} browse={[...]} />` links to featured areas and browse categories.
+- `<ExhibitNote manifest={props.manifest} />` shows the abstract and themes on work pages. If a manifest has its own `summary`, that is shown instead.
+
+When an item is added to the collection, add it here too, or it will not appear under Browse.
+
 ## Preview from the monorepo
 
 Working inside `nulib-ds/canopy`? Run `npm run preview:template` to stage this starter into `.template-preview/`, install its dependencies, and launch `npm run dev`. Stop the script with `Ctrl+C` when you are done.

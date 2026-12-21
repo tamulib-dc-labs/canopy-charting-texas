@@ -1,5 +1,9 @@
 navigation:
-  - href: /search
-    label: Works
   - href: /about
     label: About
+  - href: /feature
+    label: Featured Areas
+  - href: /browse
+    label: Browse
+  - href: /search
+    label: Works

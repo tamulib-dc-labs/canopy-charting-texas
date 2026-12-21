@@ -1,0 +1,710 @@
+{
+  "features": [
+    {
+      "slug": "preface",
+      "title": "Preface",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2/1701,160,8810,6607/800,600/0/default.jpg"
+    },
+    {
+      "slug": "shape-of-texas",
+      "title": "Shape of Texas",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/b23%2Fimage-2833020-4-98ec4a47-b304-403e-ad4e-d7c245389905.jp2/404,379,6642,4980/800,600/0/default.jpg"
+    },
+    {
+      "slug": "immigration-and-land-grants",
+      "title": "Immigration and Land Grants",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/03a%2Fimage-6336467-d9f7d02c-06a8-49ac-baf2-7ede513383dc.jp2/1914,2972,3828,2871/800,600/0/default.jpg"
+    },
+    {
+      "slug": "early-maps-and-print",
+      "title": "Early Maps and Print",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/1c0%2Fimage-5966669-a-2374c3cf-9b3a-4997-874d-dac66101f420.jp2/1230,221,2931,2198/800,600/0/default.jpg"
+    },
+    {
+      "slug": "tools-techniques-and-methods",
+      "title": "Tools, Techniques, and Methods",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/ebf%2Fimage-778005-3-eae9ab88-caaa-486b-9426-11d8d2eb912f.jp2/277,326,2076,1554/800,600/0/default.jpg"
+    }
+  ],
+  "browse": [
+    {
+      "slug": "shape-of-texas",
+      "title": "Shape of Texas",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/b23%2Fimage-2833020-4-98ec4a47-b304-403e-ad4e-d7c245389905.jp2/226,289,6878,5166/800,600/0/default.jpg",
+      "items": [
+        "422556fa-87d8-4dbd-8968-489ceff3b7f2",
+        "be6fbad7-e010-4496-9cb4-87332c0d1fa4",
+        "ae6db27c-4664-4056-8bc3-3f2bde666f05",
+        "1871086f-1dd6-4d5b-82e5-9b0503b2cef1",
+        "f19d961b-c92a-4633-a144-c94df15c1ed5",
+        "4cc57850-b10a-4143-9640-3e1ea1f73f9d",
+        "4309be8b-a766-433c-a7b2-b0d5f816c32d",
+        "aaebe3b8-8b19-4ca7-9acf-d318e8b04eb2",
+        "424be433-43ed-4adf-99eb-2d0fdda99610",
+        "72f373a0-43a7-49a2-8b5f-d36a4b475b52",
+        "2b7dff55-0e01-4c74-ba3f-b3bbd26f93ec",
+        "d71d0b6a-324d-4bab-ab49-d7833572f62a",
+        "a17c46c4-2ccb-4f13-accc-6cdbe9762f5b",
+        "daeea8c2-90fc-4c0c-aeaa-df2be5e09f57",
+        "5bde13da-dc2e-40fc-8dbf-7e2dd7cc7193",
+        "6acafca9-b1f6-447a-b13a-8dc6b55bfda9",
+        "b26e6281-ff25-4cd1-a2e8-a0a38749bfa1",
+        "60e5de95-fa92-4fce-b16c-313d1550e8eb",
+        "ed1959fa-6546-47fb-9676-7341ccf78186",
+        "d870a170-d81f-4175-bcca-af68e63071f1"
+      ]
+    },
+    {
+      "slug": "early-maps-and-print",
+      "title": "Early Maps and Print",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/1c0%2Fimage-5966669-a-2374c3cf-9b3a-4997-874d-dac66101f420.jp2/629,213,4112,3084/800,600/0/default.jpg",
+      "items": [
+        "7d2c2e85-99d3-447b-9a0c-6b4f98f99e6b",
+        "ed3c5253-5080-42aa-857d-395ee0ccc762",
+        "8b4c20b9-b247-4107-9299-a053bef6752c",
+        "1e514f3d-ac5d-4bcf-b64c-99fcb226ab8c",
+        "29ece70c-d09b-4299-8c9c-b1c3588a123e",
+        "8b554359-c85c-4db4-bd79-890177e48240",
+        "60e5de95-fa92-4fce-b16c-313d1550e8eb",
+        "420122a2-1c03-47ed-967b-edacdea7821e",
+        "e8080e3f-f58d-49e2-bcd4-7a656461828b",
+        "cb2921c1-9ca0-499c-95c8-0ea867300e77",
+        "ed1959fa-6546-47fb-9676-7341ccf78186",
+        "f46d0092-7442-4e71-b557-4bdbc5f77c8a",
+        "325cb32d-6fc9-4f39-9567-caac9e291f38",
+        "d870a170-d81f-4175-bcca-af68e63071f1",
+        "dd0281e8-1775-4b73-b083-e53bea5dce62"
+      ]
+    },
+    {
+      "slug": "immigration-and-land-grants",
+      "title": "Immigration and Land Grants",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/856%2Fimage-6426261-2-ffc2c422-3209-4574-afd1-e08e99f9ace3.jp2/1060,1794,3271,2453/800,600/0/default.jpg",
+      "items": [
+        "7ea36616-4c7a-454e-b67e-8f4a56a19354",
+        "6a5dc676-e5fd-403b-a1e5-af0a8266f6db",
+        "1800fdd0-d02c-4691-9bfb-c18d4b350e3a",
+        "ee742245-11d5-4507-8533-c5e75b666461",
+        "6bbfd7b6-aabd-4677-ae5c-9a4603187dcb",
+        "c2954cbf-2ce0-4265-9b26-a8e813182202",
+        "2ec57077-0212-4829-a5a5-e5a1d496aa7d",
+        "43e0e1ff-c613-483b-a6e3-5aa2742d8d1a",
+        "86e554fe-7585-42a4-b30a-ba8517e35117",
+        "2cceea72-792a-462c-b57b-d84276243a7c",
+        "d4b9a9b2-df36-47b4-99ba-c6bfcdab67d4"
+      ]
+    },
+    {
+      "slug": "tools-techniques-and-methods",
+      "title": "Tools, Techniques, and Methods",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/ebf%2Fimage-778005-3-eae9ab88-caaa-486b-9426-11d8d2eb912f.jp2/106,362,2434,1826/800,600/0/default.jpg",
+      "items": [
+        "da21a695-35ac-4d83-864c-4fe1adba04d1",
+        "d66621a8-79ef-46b8-9b6c-8e01081ecde9",
+        "7e7b3a8a-52f6-45c0-8539-3d03820e4ead",
+        "0f0896bc-6871-4e89-b67b-5585434e3434",
+        "45b4f069-68ab-4fc8-8388-df6d721aa084",
+        "45d01db3-743f-427f-a460-6ac0b95515d8",
+        "01d9b8c9-c93c-4e2d-bde4-dee1939d09d8",
+        "76a4652e-a54e-46c9-903b-7fd52224c7dd",
+        "f5476516-eb1d-460e-a68c-76a4926bc5f6",
+        "7db26160-1873-4960-8ca8-5e421be35b6e",
+        "dc559b29-ba90-44a0-b52d-76d7be22d7ea",
+        "57f730c7-bb98-467c-819f-26ddace7b366",
+        "a53b3c7f-9e0c-46ef-ad00-eeb458253328"
+      ]
+    },
+    {
+      "slug": "all-exhibit-items",
+      "title": "All exhibit items",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/bde%2Fimage-5680176-2c7336f1-d530-47c1-95a4-848ad0c76f9e.jp2/1911,4169,2861,2145/800,600/0/default.jpg",
+      "items": [
+        "35900086-983e-472f-97db-e812ddb267dd",
+        "422556fa-87d8-4dbd-8968-489ceff3b7f2",
+        "be6fbad7-e010-4496-9cb4-87332c0d1fa4",
+        "ae6db27c-4664-4056-8bc3-3f2bde666f05",
+        "1871086f-1dd6-4d5b-82e5-9b0503b2cef1",
+        "f19d961b-c92a-4633-a144-c94df15c1ed5",
+        "4cc57850-b10a-4143-9640-3e1ea1f73f9d",
+        "4309be8b-a766-433c-a7b2-b0d5f816c32d",
+        "7ea36616-4c7a-454e-b67e-8f4a56a19354",
+        "6a5dc676-e5fd-403b-a1e5-af0a8266f6db",
+        "1800fdd0-d02c-4691-9bfb-c18d4b350e3a",
+        "aaebe3b8-8b19-4ca7-9acf-d318e8b04eb2",
+        "ee742245-11d5-4507-8533-c5e75b666461",
+        "6bbfd7b6-aabd-4677-ae5c-9a4603187dcb",
+        "424be433-43ed-4adf-99eb-2d0fdda99610",
+        "72f373a0-43a7-49a2-8b5f-d36a4b475b52",
+        "c2954cbf-2ce0-4265-9b26-a8e813182202",
+        "2ec57077-0212-4829-a5a5-e5a1d496aa7d",
+        "2b7dff55-0e01-4c74-ba3f-b3bbd26f93ec",
+        "43e0e1ff-c613-483b-a6e3-5aa2742d8d1a",
+        "86e554fe-7585-42a4-b30a-ba8517e35117",
+        "2cceea72-792a-462c-b57b-d84276243a7c",
+        "d71d0b6a-324d-4bab-ab49-d7833572f62a",
+        "a17c46c4-2ccb-4f13-accc-6cdbe9762f5b",
+        "d4b9a9b2-df36-47b4-99ba-c6bfcdab67d4",
+        "daeea8c2-90fc-4c0c-aeaa-df2be5e09f57",
+        "7d2c2e85-99d3-447b-9a0c-6b4f98f99e6b",
+        "5bde13da-dc2e-40fc-8dbf-7e2dd7cc7193",
+        "ed3c5253-5080-42aa-857d-395ee0ccc762",
+        "8b4c20b9-b247-4107-9299-a053bef6752c",
+        "1e514f3d-ac5d-4bcf-b64c-99fcb226ab8c",
+        "6acafca9-b1f6-447a-b13a-8dc6b55bfda9",
+        "29ece70c-d09b-4299-8c9c-b1c3588a123e",
+        "b26e6281-ff25-4cd1-a2e8-a0a38749bfa1",
+        "8b554359-c85c-4db4-bd79-890177e48240",
+        "60e5de95-fa92-4fce-b16c-313d1550e8eb",
+        "420122a2-1c03-47ed-967b-edacdea7821e",
+        "e8080e3f-f58d-49e2-bcd4-7a656461828b",
+        "cb2921c1-9ca0-499c-95c8-0ea867300e77",
+        "ed1959fa-6546-47fb-9676-7341ccf78186",
+        "f46d0092-7442-4e71-b557-4bdbc5f77c8a",
+        "325cb32d-6fc9-4f39-9567-caac9e291f38",
+        "d870a170-d81f-4175-bcca-af68e63071f1",
+        "da21a695-35ac-4d83-864c-4fe1adba04d1",
+        "d66621a8-79ef-46b8-9b6c-8e01081ecde9",
+        "7e7b3a8a-52f6-45c0-8539-3d03820e4ead",
+        "0f0896bc-6871-4e89-b67b-5585434e3434",
+        "45b4f069-68ab-4fc8-8388-df6d721aa084",
+        "45d01db3-743f-427f-a460-6ac0b95515d8",
+        "dd0281e8-1775-4b73-b083-e53bea5dce62",
+        "01d9b8c9-c93c-4e2d-bde4-dee1939d09d8",
+        "76a4652e-a54e-46c9-903b-7fd52224c7dd",
+        "f5476516-eb1d-460e-a68c-76a4926bc5f6",
+        "7db26160-1873-4960-8ca8-5e421be35b6e",
+        "dc559b29-ba90-44a0-b52d-76d7be22d7ea",
+        "57f730c7-bb98-467c-819f-26ddace7b366",
+        "a53b3c7f-9e0c-46ef-ad00-eeb458253328"
+      ]
+    },
+    {
+      "slug": "annexation",
+      "title": "Annexation",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/014%2Fimage-6275054-6a1d3ff3-5888-4da3-88a7-65e805900d6c.jp2/29,267,12142,9106/800,600/0/default.jpg",
+      "items": [
+        "b26e6281-ff25-4cd1-a2e8-a0a38749bfa1",
+        "daeea8c2-90fc-4c0c-aeaa-df2be5e09f57",
+        "aaebe3b8-8b19-4ca7-9acf-d318e8b04eb2"
+      ]
+    }
+  ],
+  "items": {
+    "35900086-983e-472f-97db-e812ddb267dd": {
+      "title": "Mexico or New Spain: in which the motions of Cortes may be traced",
+      "issued": "1795",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/0a0%2Fimage-5966672-24c8e5de-6684-4335-96b5-5a3e2eea5697.jp2",
+      "abstract": [
+        "This map appears in the atlas Rev. Dr. Robertson's History of America. Kitchin is listed as one of the map’s cartographers, though he is better known for serving as the English Royal Hydrographer. While the area between New Mexico and Louisiana is marked as “Great Space of Land unknown,” the map shows several of the indigenous Caddo settlements in northeast Texas, as well as LaSalle’s failed 1685 colony on Garcitas Creek near Lavaca Bay."
+      ],
+      "spotlightId": "f90c3298a75c979416c4c1d4de07bbb3"
+    },
+    "422556fa-87d8-4dbd-8968-489ceff3b7f2": {
+      "title": "A new map of Texas, Oregon, and California with the regions adjoining",
+      "issued": "1846",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/bf2%2Fimage-5934326-30f3a73e-2d21-47a5-a5a5-a9d5396b886a.jp2",
+      "abstract": [
+        "This landmark 1846 map shows the United States’ expanding frontier: the northern and southern paths of “Fremont’s route” through “Indian Territory”; a caravan route from Missouri to Santa Fe; and the Great Spanish Trail from California to Sana Fe. Texas, now part of the United States and occupying its greatest area, appears in a “stove pipe” shape, with its claims extending past the upper reaches of the Río Grande. These claims were dropped as part of the Compromise of 1850 in return for federal assumption of Texas’s public debt. The map also shows early counties across Texas."
+      ],
+      "spotlightId": "da0a419be8c601016fdefb196749c553"
+    },
+    "be6fbad7-e010-4496-9cb4-87332c0d1fa4": {
+      "title": "Neueste karte von Mexico: nach den besten Quellen entw. u. gezeichen",
+      "issued": "1845",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/bb0%2Fimage-5966673-91d338cb-a793-427c-88a3-acd095e20263.jp2",
+      "abstract": [
+        "This 1845 map shows the Republic with its border following the Nueces River. While Texas’s eastern boundary was defned by the 1819 Adams-Onís Treaty between the United States and Spain, the southern- and westernmost boundaries with Mexico were under dispute throughout the Republic’s existence. Texas claimed eastern New Mexico as the western boundary and the Río Grande as the southern boundary; Mexico claimed the Nueces River."
+      ],
+      "spotlightId": "ab1f8299a15b5396ea463ec031fc84c4"
+    },
+    "ae6db27c-4664-4056-8bc3-3f2bde666f05": {
+      "title": "Carte des États-Unis d'Amérique: du Canada, du Nouveau Brunswick, et d'une parte de la Nouvelle Bretagne",
+      "issued": "1838",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/e49%2Fimage-5946902-8a570eb2-f5f8-4561-8c28-c05a65030f99.jp2",
+      "abstract": [
+        "This 1838 French map of the United States is one of the earliest non-American maps to include the Republic of Texas. Competing land claims between Texas, Mexico, and the United States meant that borders varied greatly between maps of this era, in this case producing a heart shape."
+      ],
+      "spotlightId": "41e1a987a99c8ea19223436184089706"
+    },
+    "1871086f-1dd6-4d5b-82e5-9b0503b2cef1": {
+      "title": "Mexico and Guatimala",
+      "issued": "[between 1826 and 1832]",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/57b%2Fimage-6495229-6789e6bd-7c08-4677-8413-49152a6c4f64.jp2",
+      "abstract": [
+        "This map focuses on Mexico and Central America, although it also has good detail of New Mexico and Texas, which were still parts of Mexico. New Mexico is shown as a narrow strip of land along the upper Río Grande River. The caminos reales connecting French Natchitoches and Santa Fé with Mexico City are prominently delineated. Small crosses on the map identify the locations of numerous mines."
+      ],
+      "spotlightId": "b303600d7fcc95b1237349ac2920c497"
+    },
+    "f19d961b-c92a-4633-a144-c94df15c1ed5": {
+      "title": "Colton's Texas",
+      "issued": "1873?",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2",
+      "abstract": [
+        "This map of Texas includes inset maps of the Panhandle, Galveston Bay, and Sabine Lake, and clearly shows the numerous, small counties in the eastern part of the state in contrast to the absence of counties in the west. Since Waller County is present, the map’s production can be dated to 1873, though curiously Aransas County, created in 1871, is not. Following the Civil War, Texas was again being promoted for settlement. The map shows towns, rivers, mountains, roads, railroads, stations, forts, and other information that would benefit prospective settlers."
+      ],
+      "spotlightId": "8c05dcb7dcfec8db176da2942b387141"
+    },
+    "4cc57850-b10a-4143-9640-3e1ea1f73f9d": {
+      "title": "Méxique",
+      "issued": "1845?",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/bda%2Fimage-6419992-b532ee2e-eda5-42a1-a0bf-f424c19bb040.jp2",
+      "abstract": [
+        "Duvotenay produced several maps of Mexico. This 1845 version shows the Republic prior to the Mexican-American War. The divot just north of El Paso on the western border is an unusual feature."
+      ],
+      "spotlightId": "00d10c93a6bee76a5c992fef0cc896b4"
+    },
+    "4309be8b-a766-433c-a7b2-b0d5f816c32d": {
+      "title": "Nouvelle Carte du Mexique, Du Texas Et D'Une Partie Des Etats Limitrophes; Dediee a l'Academie Royale des Sciences de l Institut de France. Par A.H. Brue, Geographe du Roi, Membre de la common. centrale de la societe de Geographie de Paris, membre-honoraire de celle de Londres, and a. Revue et augmentee par Ch. Picquet, Geographe du Roi et du Due d'Orleans, Proprietaire des Cartes et Atlas de Brue, Quai Conti No. 17, pres de l'Institut. Paris, 1840. Publiee en 1834; Revue en 1837, 1839, 1840",
+      "issued": "1840",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/789%2Fimage-5828242-56164129-f472-43ba-822b-6954fa0e66be.jp2",
+      "abstract": [
+        "The 1840 version of Brué’s map, originally published in 1834, acknowledges France’s steps to recognize Texan independence through the use of “Texas” in the title, a first for a French map.",
+        "Despite French support for the Republic, the map shows the Nueces River as the boundary with Mexico, not the Río Grande as claimed by Texas. There is a certain irony to this given the French claim, based on LaSalle’s 1685 colony, that the boundary of Louisiana was the Río Grande, not the Sabine.",
+        "Within Texas, the map shows settlements, a transportation network of roads, and proposed railroads.",
+        "Presented in honor of Friends of the Texas A&M University Libraries President Deanna Fischer '88 on April 6, 2019."
+      ],
+      "spotlightId": "de6cf20e3607856c0d331189ba78db61"
+    },
+    "7ea36616-4c7a-454e-b67e-8f4a56a19354": {
+      "title": "A.R. Roessler's latest map of the state of Texas : exhibiting mineral and agricultural districts, post offices and mailroutes [sic], railroads projected and finished, timber, prairie, swamp lands, etc. etc. etc.",
+      "issued": "1874",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/e31%2Fimage-tn27938-06c87f18-9b6d-4077-84f7-96d31c20280e.jp2",
+      "abstract": [
+        "Roessler’s 1874 map is one of the great representations of Texas. It preserves considerable geological data based on the Texas Geological Survey of the 1850s as conducted by Benjamin Shumard, the chief geologist of Texas, for whom Roessler worked. In scale, detail, and content it surpasses Roemer’s 1849 map. Its depiction of the state’s natural resources and agricultural zones is extensive. For instance, Roesseler used 7 distinct symbols for different types of trees and 22 different symbols to indicate commercially important mineral and geological points of interest. His labeling of resources such as coal, brown coal, and mineral asphalt anticipates the petroleum discoveries that would transform the state. The map’s left inset provides considerable information about the varieties of soils and ground covers as well as indicating what types of crops could be cultivated. Purchased with funds from the Clements Endowment"
+      ],
+      "spotlightId": "3602657fb171a9342a536e4f444fc21d"
+    },
+    "6a5dc676-e5fd-403b-a1e5-af0a8266f6db": {
+      "title": "Topographisch-geognostische Karte von Texas : mit Zugrundelegung der geographischen Karte v. Wilson nach eigenen Beobachtungen bearbeitet",
+      "issued": "[1849]",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/1f7%2Fimage-00004381467-18304958-0487-4ffe-a760-508aa8aa06fc.jp2",
+      "abstract": [
+        "This is the first geologic map of Texas and one of the most accurate from the Republic period, created by the father of Texas geology, Ferdinand Roemer.",
+        "Roemer came to Texas at the insistence of Prince Carl of Solms-Braunfels, commissioner-general of the Adelsverein, to document the mineral resources of Texas and produce a map. His trip was supported by Alexander von Humboldt. The multilayered detail includes not only the topographic relief and color-coded geological information, but also settlements, land grants, forts, ferries, roads, etc. This map even uses distinct symbols to identify oak vs. pine trees in what is now the Cross Timbers area."
+      ],
+      "spotlightId": "62613de93e5b2d928870276c5dfea3f7"
+    },
+    "1800fdd0-d02c-4691-9bfb-c18d4b350e3a": {
+      "title": "Karte von Texas, entworfen nach den Vermessungen welche in den Acten der General Land Office der Republic, liegen bis zum Jahr 1839",
+      "issued": "1845?",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/bde%2Fimage-5680176-2c7336f1-d530-47c1-95a4-848ad0c76f9e.jp2",
+      "abstract": [
+        "This early German immigration map, based on the 1839 Hunt & Randel map, was likely published around 1845 for the Society for the Protection of German Immigrants in Texas, the Adelsverein. The map highlights and labels the two colonies to which the Society had purchased colonization rights. \"Bourgeois D'Orvanne et Comp.\" is situated west of San Antonio; \"Fischer et Comp. Verein\" is located just to the north of that location. An inset map to the lower right situates Texas between Mexico, the United States, and the Gulf of Mexico."
+      ],
+      "spotlightId": "7f5d5b28b0cb6bccc25df2b6544f12bc"
+    },
+    "aaebe3b8-8b19-4ca7-9acf-d318e8b04eb2": {
+      "title": "Mapa de los Estados Unidos Mejicanos: arreglado a la distribucion que en diversos decretos ha hecho del territorio el Congreso General Mejicano",
+      "issued": "1851",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/014%2Fimage-6275054-6a1d3ff3-5888-4da3-88a7-65e805900d6c.jp2",
+      "abstract": [
+        "The 1851 Jean-Frédéric Rosa map is regarded as the rarest of the three ‘Treaty Maps’ used to resolve Mexico-United States border disputes, including areas in the Gadsden Purchase.",
+        "Produced for the Mexican Congreso General by Rosa, the map reflects the recognition of American claims in Texas; Austin’s grant is still labeled as “Concesion hecha a Austin.” The eastern border, the Sabine River, is the same as it had been since 1819. However, following Annexation in 1846, when the United States accepted Texan territorial claims, the southern and western borders were contested as far as Santa Fé.",
+        "Acquired with the support of the Louise and Floyd Chapman Endowment for Texas History, the Class of ‘62 Cushing Library Endowment, and the Dan & Barbara Clinton ‘52 Endowed Challenge Grant."
+      ],
+      "spotlightId": "ad8d6466712965ac4ebce0a1298cae66"
+    },
+    "ee742245-11d5-4507-8533-c5e75b666461": {
+      "title": "Texas: eine geographische Skizze bearbeitet nach Berghaus Länderkunde und den neuesten Forschungen des Prinzen Carl zu Solms Braunfels und anderer Reisenden",
+      "issued": "1847",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/03a%2Fimage-6336467-d9f7d02c-06a8-49ac-baf2-7ede513383dc.jp2",
+      "abstract": [
+        "Designed for German emigrants, this scarce map highlights lands owned by the Adelsverein, a consortium of noblemen dedicated to establishing German colonies in Texas. The map has distances from Galveston and Indian Point to various locations. It shows the road from Port Lavaca through several settlements to San Sabá, along with the camino real between Presidio Río Grande and Nacogdoches."
+      ],
+      "spotlightId": "f500ef006ac57327c648df44bc031f5a"
+    },
+    "6bbfd7b6-aabd-4677-ae5c-9a4603187dcb": {
+      "title": "Appletons' southern and western travellers' guide : with new and authentic maps, illustrating those divisions of the country, and containing sectional maps of the Mississippi and Ohio rivers, with plans of cities, views,etc...",
+      "issued": "1850",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/f93%2Fimage-527384-1-f1dd21cd-2b64-449b-b955-4ed353860fc7.jp2",
+      "abstract": [
+        "Appletons’ is a comprehensive guide for travelers venturing west of Pittsburg with \"full and accurate descriptions of the principal cities, towns and villages.” Though published after the Compromise of 1850, the inset map of Texas does not reflect the change in the state’s boundaries with New Mexico."
+      ],
+      "spotlightId": "c2ef3b86da8f197e451fa135b468ca17"
+    },
+    "424be433-43ed-4adf-99eb-2d0fdda99610": {
+      "title": "Map of the state of Texas: engraved to illustrate Mitchell's school and family geography",
+      "issued": "1846",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/f57%2Fimage-1648288-343e34c7-4bc0-4367-be35-d53f5d3e8df9.jp2",
+      "abstract": [
+        "This small map provides much information. The evident county names and boundaries show the pattern of settlement in the eastern part of Texas. The high level of detail includes stagecoach roads, railroads, towns, rivers, and forts. This map also marks the first appearance of Dallas on a Texas map."
+      ],
+      "spotlightId": "b03df1c8352799d667de2443efe63603"
+    },
+    "72f373a0-43a7-49a2-8b5f-d36a4b475b52": {
+      "title": "The United States: and the relative position of the Oregon and Texas",
+      "issued": "[1850?]",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/b19%2Fimage-00004447425-1-dbe97ddc-6477-46fd-9222-b8b9409d4de4.jp2",
+      "abstract": [
+        "This circa 1850 map by James Wyld is one of only a few that show the extensive Texan land claim encompassing parts of present New Mexico, Oklahoma, Colorado, and Wyoming. The stovepipe shape suggests that the boundaries defined by the Republic’s Congress in December 1836 were taken seriously by other governments. Two treaty lines extend west from Texas: one from 1835 and one from 1848, both between the United States and Mexico."
+      ],
+      "spotlightId": "741e55281110eea6e46952b16703ee24"
+    },
+    "c2954cbf-2ce0-4265-9b26-a8e813182202": {
+      "title": "Galveston Bay and Texas Land Company",
+      "issued": "1830",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/e1b%2Fimage-4980806-1-47b6ebb1-0344-42d7-8d01-a219a041d0a5.jp2",
+      "abstract": [
+        "The Galveston Bay and Texas Land Company, the first of its type in the United States, was founded in New York in 1830s by empresarios Joseph Vehlein, David G. Burnet, and Lorenzo de Zavala, who had received grants for land east of the San Jacinto River and north of Nacogdoches from the Mexican government. The company owned no land, but rather sold scrip, which was a permit to settle. To obtain title to the land, the settlers would have to meet the requirements of Mexican colonization law. This scrip No. 5549 was in the name of Anthony Dey, one of the company’s officials. Scrips were offered in two options, for either one labor (just over 177 acres) or one sitio (about 4428 acres); this document is an example of the former. However, just before the company began issuing scrip, the Mexican government had forbidden any further immigration to Texas from the United States. The inset map shows the Vehlein-Burnet-de Zavala empresario grants, located immediately to the east of Austin’s Colony between the San Jacinto and Sabine Rivers."
+      ],
+      "spotlightId": "884b1b484fe401bb7d4d3d758afe930e"
+    },
+    "2ec57077-0212-4829-a5a5-e5a1d496aa7d": {
+      "title": "Certification of land sale from John Houlihan, on the McMullen and McGloin colony, to Allen Hillway, of New Orleans, January 29, 1838",
+      "issued": "1838",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/87e%2Fimage-6426261-1-5ca8dff3-2979-48e7-ba01-314ffa7db31b.jp2",
+      "abstract": [
+        "This Republic era document with the Seal of the Republic of Texas certifies a land sale between John Houlihan and Allen Hillway, and contains the signatures of Houlihan, Hillway, and Nathaniel Townsend, the Consul at New Orleans for the Republic of Texas appointed by Sam Houston. Houlihan was an agent of the McMullen-McGloin colony and the Republic while also being one of the original land grantees in the McMullen-McGloin colony of San Patricio de Hibernia. John McMullen and James McGloin founded their colony in 1828 after an empresario contract originally granted to John G. Purnell and Benjamin D. Lovell was relinquished. The contract called for settling 200 families on the left bank of the Nueces River above the coastal reserve. In October 1831 the colonists laid out a town on the east bank of the Nueces, which they called San Patricio de Hibernia, or St. Patrick of Ireland, for the patron saint of their homeland."
+      ],
+      "spotlightId": "db42f9c1c1c0b9e84aea4c41fe12e5f7"
+    },
+    "2b7dff55-0e01-4c74-ba3f-b3bbd26f93ec": {
+      "title": "Mexico, California and Texas",
+      "issued": "1851",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/269%2Fimage-5966107-2efb435f-6c5d-435e-ae83-fbae21f21e34.jp2",
+      "abstract": [
+        "This map retains the pre-Mexican War boundaries for the United States and presents vignettes of the region of geographic, historical, and cultural scenes, such as panning for gold, Mexican peasants, and the Mayan ruins of Uxmal. Texas is shown at almost its largest configuration, laying claim to the source of the Río Grande in New Mexico. To represent its largest boundary, the panhandle would need to stretch to the 42nd parallel in present-day Wyoming. Major and minor settlements are present, and of particular interest is some confusion about the Colorado and Red Rivers. The Colorado is located in the position where one would expect it on the map, but while prominently labeled, it is marked as the Red River. The Red River itself, the boundary with Oklahoma, is name the Natchitoches River."
+      ],
+      "spotlightId": "d6f0cb2b96761239ef04efc5f801df3c"
+    },
+    "43e0e1ff-c613-483b-a6e3-5aa2742d8d1a": {
+      "title": "Texas: observations, historical, geographical and descriptive : in a series of letters, written during a visit to Austin's colony, with a view to a permanent settlement in that country, in the Autumn of 1831",
+      "issued": "1833",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/87a%2Fimage-4899198-1-a2c7940b-1078-4a3d-a610-7e3f85c224b0.jp2",
+      "abstract": [
+        "Mary Austin Holley, a Connecticut native, was the first Anglo-American to write and publish a book about Texas. Holley records her impressions and experiences of her 1831 visit and includes a map of the State of Coahuila y Tejas that shows the major rivers and land grants. Stephen F. Austin, her cousin, reserved land for her on Galveston Bay where she lived during her subsequent visits to Texas. Acquired with support from the Louise and Floyd Chapman Endowment for Texas History."
+      ],
+      "spotlightId": "e815218a8e1900d3fe221419795486e5"
+    },
+    "86e554fe-7585-42a4-b30a-ba8517e35117": {
+      "title": "Texas: the rise, progress, and prospects of the Republic of Texas",
+      "issued": "1841",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/696%2Fimage-in00001120788-0001-2993d1f2-684c-4b2f-a59d-d19ca75d0353.jp2",
+      "abstract": [
+        "Kennedy's two-volume work on the Republic of Texas did much to encourage English and European settlement in Texas. Four maps, including John Arrowsmith's rare Map of Texas were published with Volume I. The influence of the book was far-reaching and helped Texas gain recognition as an independent state by Great Britain on November 16, 1840. Kennedy served as Texan Consul in London and returned to Texas as British Consul at Galveston. The well-known bibliographer of Texas John Jenkins wrote, “the large map by John Arrowsmith ranks with those of Tanner and Emery as the best maps of Texas during the period of the Republic. It is a monument to Texas cartography, but apparently was included in only a portion of the copies of the original edition, as only a small percentage of surviving copies contain it.” Gift of Amy B. ’84 and Tim A. Leach ’82"
+      ],
+      "spotlightId": "3623e36a13d3d40a9cceca23f522e88f"
+    },
+    "2cceea72-792a-462c-b57b-d84276243a7c": {
+      "title": "The Texan emigrant: being a narration of the adventures of the author in Texas, and a description of the soil, climate, productions, minerals",
+      "issued": "1840",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/2af%2Fimage-778454-1-54eca1eb-c459-448b-9809-99264e96c798.jp2",
+      "abstract": [
+        "Col. Edward Stiff’s The Texan Emigrant is an early guidebook to Texas with a map highlighting the empresario grants. Stiff writes that his motive for producing it was to “safely conduct emigrants to favourable localities, and in a cheap way acquaint them with things necessary to be known”; he explains that “he has supplied such data, as will enable those thinking of a removal, to knowingly decide if it is expedient to seek a home in the new Republic or not.”"
+      ],
+      "spotlightId": "fbf175a5511734b89da87b61c4d64023"
+    },
+    "d71d0b6a-324d-4bab-ab49-d7833572f62a": {
+      "title": "Texas",
+      "issued": "1835",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/c4b%2Fimage-6441913-a-75b8be90-2e55-417f-86e4-cc6179707c11.jp2",
+      "abstract": [
+        "Published as the political tensions escalated toward the Texas Revolution, Bradford’s map is considered the first map showing Texas’s shift from a Mexican province, Coahuila y Tejas, to a Republic. This map owes a great deal to Austin’s 1830 Map of Texas, the most accurate map of that time, but Bradford included more empresario land grants, named numerous settlements, and opted for the disputed 1819 border with Arkansas."
+      ],
+      "spotlightId": "f7a150793da3882158dd5257dfc9d187"
+    },
+    "a17c46c4-2ccb-4f13-accc-6cdbe9762f5b": {
+      "title": "Message from the President of the United States, in relation to the boundary between the United States and the Republic of Texas, January 20, 1842.",
+      "issued": "[1842?]",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/d17%2Fimage-1214433-c8a8831a-3bac-444b-a037-02452258c4d9.jp2",
+      "abstract": [],
+      "spotlightId": "108d46fefca23d440aba2df7097d3eb4"
+    },
+    "d4b9a9b2-df36-47b4-99ba-c6bfcdab67d4": {
+      "title": "Braman's information about Texas",
+      "issued": "1858",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/2e7%2Fimage-2703188-1-1912fa35-1b7b-46d8-98e9-74923cd256a7.jp2",
+      "abstract": [
+        "Braman’s book was considered a reputable immigrant’s guide for life in Texas with information about soil, climate, the land system, land claims, and agricultural practices. Notable chapters include \"Stock-Raising,\" \"Wheat,\" \"Schools,\" and \"Taxation.\""
+      ],
+      "spotlightId": "9e015ecf10a8c0f7fdf351c8232df16c"
+    },
+    "daeea8c2-90fc-4c0c-aeaa-df2be5e09f57": {
+      "title": "Annexation of Texas to the United States: Message from the President of the United States, in compliance with a resolution of the House of Representatives of the 13th instant, respecting an annexation of Texas to the United States.",
+      "issued": "[1837]",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/1aa%2Fimage-1125894-ab601156-304f-4915-bfa3-857baa2bc186.jp2",
+      "abstract": [
+        "In September 1836, Texas voted overwhelmingly in favor of annexation by the United States. However, when Mexico threatened war, President Martin van Buren refrained from annexing Texas; slavery was a factor as well. Instead, the United States granted diplomatic recognition to Texas in 1837, and in 1842 finalized efforts to resolve the 50-mile difference in border claims: the Republic of Texas claimed the Sabine River as its border based on the 1819 Adams-Onís Treaty; the United States claimed the border 50 miles west of the Sabine. In early 1844, in response to the perceived actions of Great Britain to make Texas a protectorate, President John Tyler reopened negotiations concerning the annexation of Texas. On April 12,1844, President Tyler presented an annexation treaty to the Senate, rupturing diplomatic relations between Mexico and the United States. The Senate failed to ratify the treaty by wide margin in June 1844. Near the end of his term, President Tyler tried again. Through a joint resolution of both houses of Congress, he offered Texas statehood with certain conditions:",
+        "* Texas would keep both its public lands and its public debt, * it would have the power to divide into four additional states \"of convenient size\" in the future if it so desired, and * it would deliver all military, postal, and customs facilities and authority to the United States government. With the support of President-elect Polk, the joint resolution passed on March 1, 1845, and Texas was admitted into the United States on December 29, 1845. Left unsettled was the southern boundary of Texas: the Río Grande or the Río Nueces. It took the Mexican-American War to settle the border dispute."
+      ],
+      "spotlightId": "ce2a3b17080fdd2ead0f1acdef672b27"
+    },
+    "7d2c2e85-99d3-447b-9a0c-6b4f98f99e6b": {
+      "title": "Regni Mexicani seu Novae Hispaniae, Ludovicianae, N. Angliae, Carolinae, Virginiae et Pensylvaniae necnon insularum archipelagi Mexicani in America Septentrionali",
+      "issued": "Between 1716 and 1737?",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/d84%2Fimage-3968647-902b7447-294a-44bc-90cb-8a928e4babcf.jp2",
+      "abstract": [
+        "Derived from De L'Isle's landmark 1703 map of Mexico and Florida, this decorative map incorporates information from French explorers like La Salle, Bienville, and d'Iberville. In addition to the Great Lakes, the mouth of the Mississippi, and villages in the lower Mississippi Valley and Texas, where the Spanish were erecting presidios and associated missions, the English settlements on the Atlantic coast are accurately portrayed for the first time. This map includes rich pictorial imagery of Spanish activity in the West Indies and New Mexico. It shows tracks of the Spanish galleons and routes to Havana, alluding to the annual trade fleets. Another image portrays a naval battle, possibly a lone British or French ship attacking the Spanish galleons. Europeans carry chests of precious metals—a metaphor for the riches of America—while the indigenous inhabitants, identified with feathered headdresses, observe European avarice."
+      ],
+      "spotlightId": "6af2c67f1b142debc6e01d17968aaeb6"
+    },
+    "5bde13da-dc2e-40fc-8dbf-7e2dd7cc7193": {
+      "title": "Map of the United States and their territories between the Mississippi and the Pacific Ocean and part of Mexico",
+      "issued": "1858?",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/38d%2Fimage-5966677-1fb0aa5e-8db4-4c4d-bf9d-829ddc02086d.jp2",
+      "abstract": [
+        "A cornerstone piece for the cartography of the United States, this map is the culmination of decades of surveys and explorations done under the auspices of the federal government. While large sections are marked as “unexplored territory,” Emory assembled the information from earlier efforts, especially from the years since the 1848 Treaty of Guadalupe Hidalgo, together with the information gathered during his surveys, into an accurate cartographic depiction of the trans-Mississippi west. Many early roads and forts are shown, especially in the western parts of Texas and along the Missouri and its tributaries. This map shows large, transitional territories of Nebraska, Kansas, New Mexico, Utah, Oregon, Washington, and Minnesota. It shows the U.S.-Mexico boundary with both the pre- and post-Gadsden demarcations."
+      ],
+      "spotlightId": "d578f89e99e12cbc1e3fbb3c0df31380"
+    },
+    "ed3c5253-5080-42aa-857d-395ee0ccc762": {
+      "title": "Carte du Mexique et de la Nouvelle Espagne: contenant la partie australe de l'Amérique Septentle",
+      "issued": "1779",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/a3e%2Fimage-00004563018-fbf0a05c-e72b-400f-8c92-e8c992981794.jp2",
+      "abstract": [
+        "D'Anville's map, published by Venetian François Santini, is a particularly important map of the United States, Mexico, and the Gulf of Mexico. While the detail within Mexico is dense, it does not identify who owns the land north of the Río Grande, here labeled Rio del Norte. Notably, the land of the indigenous Tecas people is identified, even though the map labels a large area as unknown country. The map notates La Salle's explorations in Texas in 1685 and French discoveries near Galveston in 1720. The Sabine River is here misnamed as the Rio de Adayes. The elegant cartouche features a waterfall, alligator, climbing animals, natives, and other rich detail. Interestingly, there are four scales at bottom center: Milles d'Italie, Lieues Communes de France, Lieues Marines Françoises et Angloises, and Lieues Espagnoles."
+      ],
+      "spotlightId": "05b91aaef9385f6bab54b5cdf02c249b"
+    },
+    "8b4c20b9-b247-4107-9299-a053bef6752c": {
+      "title": "Amérique Septentrionale",
+      "issued": "1845",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/23c%2Fimage-5966108-0e29246b-9c76-4976-9a5a-645e4e7ba83f.jp2",
+      "abstract": [
+        "This decorative map of North America shows Texas as a Republic, with the Río Bravo or Norte as the border with Mexico. Unlike other maps of the period, this one does not show Texan land claims to the headwaters of the Río Grande in New Mexico. The population statistics for the American states on the lower left-hand side lists the population of Texas at 200,000. The map is surrounded by decorative allegorical scenes of the Americas."
+      ],
+      "spotlightId": "04229b93bf5b054223f7cd6e4f84a442"
+    },
+    "1e514f3d-ac5d-4bcf-b64c-99fcb226ab8c": {
+      "title": "Atlas moderne: ou, collection de cartes sur toutes les parties du globe terrestre",
+      "issued": "Between 1771 1785",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/421%2Fimage-2023333-1-f10cbfa3-ecc8-4945-bb16-0f7ab434585c.jp2",
+      "abstract": [
+        "Within the Atlas Moderne, the “Carte Du Mexique Et De La Nouvelle Espagne” covers North America, with the Spanish possessions as the focus. This map conveys a wealth of information about the well-populated areas within New Spain. By contrast, there is a vast area north of the Río Bravo or Rivera du Nord (Río Grande) with few locations or details identified other than colonial outposts like Santa Fé, missions, presidios, and indigenous groups who traded with the French in Louisiana. Given the 1771 date of the map, there are some oddities like the omission of San Antonio (founded in 1718) and the attempt to portray the Everglades at the tip of Florida."
+      ],
+      "spotlightId": "b1448cfb4b3bcffa8aaa4e3627979f6a"
+    },
+    "6acafca9-b1f6-447a-b13a-8dc6b55bfda9": {
+      "title": "Colton's atlas of America: illustrating the physical and political geography of North and South America and the West India islands",
+      "issued": "1856",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/668%2Fimage-2833020-1-1aadb7e0-fdaf-440f-8abd-cddd2582129c.jp2",
+      "abstract": [
+        "Colton’s 1856 map shows the borders of Texas as we recognize them today. Within the borders, we see the ongoing development of the county system, which starts on the more populated eastern side of Texas but ends abruptly where modern day I-35 divides the state. Counties in western Texas were not established until the 1860s, with some as recently as Culberson County in 1911 and Hudspeth County in 1917."
+      ],
+      "spotlightId": "b030c9b389647d669b71e333b966b596"
+    },
+    "29ece70c-d09b-4299-8c9c-b1c3588a123e": {
+      "title": "Amérique Septentrionale",
+      "issued": "1846",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/946%2Fimage-5966668-4728a5a2-ab2c-4115-9e12-85c62d6dc690.jp2",
+      "abstract": [
+        "This decorative map of North America shows Texas as a Republic, with the Río Bravo or Norte as the border with Mexico. Unlike other maps of the period, this one does not show Texan land claims to the headwaters of the Río Grande in New Mexico. The population statistics for the American states on the lower left-hand side lists the population of Texas at 200,000. The map is surrounded by decorative allegorical scenes of the Americas."
+      ],
+      "spotlightId": "9b773a5551dc53e76b7017b1ae8ed74f"
+    },
+    "b26e6281-ff25-4cd1-a2e8-a0a38749bfa1": {
+      "title": "Texas: Message from the President of the United States transmitting the rejected treaty for the annexation of the Republic of Texas to the United States, together with the accompanying documents",
+      "issued": "1844",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/4be%2Fimage-1123169-816e67ed-17a2-434f-a0de-468543e8d062.jp2",
+      "abstract": [],
+      "spotlightId": "a3b39b3e6e9396624017524a9bb4138c"
+    },
+    "8b554359-c85c-4db4-bd79-890177e48240": {
+      "title": "Mexico",
+      "issued": "[1848?]",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/bf8%2Fimage-00004363373-5d70df75-19d4-4659-9eff-f3d234f425a7.jp2",
+      "abstract": [
+        "The borders of Texas are curiously oversized, while New Mexico is quite narrow. While the Río Grande, named the Río Bravo del Norte, serves as the southern border with Mexico, Humboldt has the Pecos River serving as the western border rather the Rio Grande, until near Santa Fé. The rest of Texas’s claimed stovepipe is not acknowledged. Overall, the coloration of the map is cautious since the Mexican-American War may not have been concluded when the map was printed. Mexico’s internal and external boundaries are marked in yellow, yet Texas is not listed as one of the Mexican states in the numerical guide."
+      ],
+      "spotlightId": "95210c5fdfa3aae4c5fa87522d7d872e"
+    },
+    "60e5de95-fa92-4fce-b16c-313d1550e8eb": {
+      "title": "Mexico  and c.",
+      "issued": "1824",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/137%2Fimage-6495231-0660c91c-82b7-4e29-b000-2bc7444d7d80.jp2",
+      "abstract": [
+        "Published in London three years after the Mexican War of Independence, this map of Mexico captures evolving political changes and border transitions. Even though Spain had discontinued the designation in 1821, the Internal Provinces of New Spain are still labeled. While most of Texas is identified as San Luis de Potosí, an unnamed area to the north of the Internal Provinces reflects Spain’s tenuous presence north of San Sabá. There are prairies south of the Colorado River, though it could also be the Brazos River as these two were often conflated."
+      ],
+      "spotlightId": "6dd9efe208524bf1e02d881cfffa1c9e"
+    },
+    "420122a2-1c03-47ed-967b-edacdea7821e": {
+      "title": "Nueva Hispania tabula nova",
+      "issued": "1574",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/1c0%2Fimage-5966669-a-2374c3cf-9b3a-4997-874d-dac66101f420.jp2",
+      "abstract": [
+        "Ruscelli’s “new map” of New Spain represents early documentation of southern North America, especially the Gulf Coast, with river names based on the expeditions of Pineda (1519), Cabeza de Vaca (1529- 36), and Moscoso (1542). The Mississippi makes its appearance as the Rio de Spiritu Santo. This particular example is considered to be the second state of this map, containing a variation from the first without being a separate print run."
+      ],
+      "spotlightId": "f19152d23dd5e3c6136da79d9ed9a4be"
+    },
+    "e8080e3f-f58d-49e2-bcd4-7a656461828b": {
+      "title": "A map of Mexico or New Spain, Florida now called Louisiana and part of California and c",
+      "issued": "1717",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/4c9%2Fimage-5966671-9d71b9fd-7e97-424f-ba4a-e98fcca2e6af.jp2",
+      "abstract": [
+        "This circa 1715 map shows Spanish, French, and English colonies in North America. Of note is the clear colonization of New Mexico and the settlements along the northern Río Grande. Since the Spanish closely guarded geographic information, it is unusual to see such detail. Texas is not named, but the Río Grande is shown as a boundary for French Louisiana; it is identified by an alternate name: the North River."
+      ],
+      "spotlightId": "7bf5a31bf13bdeb6ac6c15fa35526c54"
+    },
+    "cb2921c1-9ca0-499c-95c8-0ea867300e77": {
+      "title": "Louisiana",
+      "issued": "1812?",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/29c%2Fimage-5966674-a404b8a8-7a09-48f7-b981-6e2e7ca74e19.jp2",
+      "abstract": [
+        "Samuel Lewis, a Philadelphia cartographer, created this map of the Louisiana Territory. Lewis had previously produced authoritative maps of the original thirteen states and the Northwest Territory. Dating from 1812, this map incorporated information from the Lewis and Clark expedition, detailing previously uncharted areas of the West."
+      ],
+      "spotlightId": "2afdaead722f9a776ec6cbd30a5ac55a"
+    },
+    "ed1959fa-6546-47fb-9676-7341ccf78186": {
+      "title": "Map of Mexico: engraved for the modern traveller",
+      "issued": "1825",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/afb%2Fimage-6495232-adcf356d-c334-4aa7-8f20-c1483a067a91.jp2",
+      "abstract": [
+        "Hall’s map of Mexico details political divisions, place names, and topography. Here, present-day Texas is still part of Mexico, and California is divided into Old (or Baja) California and New California, which is bordered on the north by San Francisco Bay."
+      ],
+      "spotlightId": "52e03426617608da576288f8603e43d7"
+    },
+    "f46d0092-7442-4e71-b557-4bdbc5f77c8a": {
+      "title": "Map of the United States",
+      "issued": "1853",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/377%2Fimage-00004563020-ae329e42-ee15-4f3b-9ee7-08069df6ec7f.jp2",
+      "abstract": [
+        "The projection of this large format map peculiarly distorts the western portion of the United States. Texas is shaped oddly, especially along the border with New Mexico. This representation of the western territories contains the pre-Gadsden Purchase border with Mexico; the Oregon Territory occupying the entire Northwest and extending to the Continental Divide; and the very large Indian Territory, which sits between Utah, Missouri, and Missouri Territory. It shows Utah and New Mexico occupying their largest footprint. The map extends to include most of Central America and the western part of the West Indies."
+      ],
+      "spotlightId": "9f734c1465a2682358c85de92bb75695"
+    },
+    "325cb32d-6fc9-4f39-9567-caac9e291f38": {
+      "title": "Hispania nova",
+      "issued": "1597",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/a8d%2Fimage-5966670-c98be316-0768-411e-9870-7519f15eefbd.jp2",
+      "abstract": [
+        "One of the earliest maps of the American Southwest and Mexico, this map focuses specifically on Spanish-controlled areas. The southern part of present-day Texas is labeled Floridae Pars, with the Río Grande labeled R. de Palmas. This is one of nineteen maps of the Americas contained in Wytfiet’s atlas, the first atlas devoted exclusively to the New World. Purchased through the generosity of the Edelmiro ’67 and Alicia Muñiz Endowment for Excellence."
+      ],
+      "spotlightId": "752057aaf6caf8e98901f8e0d323c3f6"
+    },
+    "d870a170-d81f-4175-bcca-af68e63071f1": {
+      "title": "Mexico and Guatemala",
+      "issued": "1835",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/868%2Fimage-6495234-f1f64e39-2c77-491d-995f-32d79424b822.jp2",
+      "abstract": [
+        "This 1835 English map of Mexico shows the Texas -Tamaulipas border as the Nueces River. West Texas forms part of the unnamed area between the Nueces and New Mexico."
+      ],
+      "spotlightId": "52d3bf3735ef05ca20537afa991b8625"
+    },
+    "da21a695-35ac-4d83-864c-4fe1adba04d1": {
+      "title": "[Plan del presidio de San Sabá al de los Adaes y San Antonio de Véxar, comenzando desde el Nuevo Reino de Orleans demarcando todos los presidios, misiones, fuentes, pueblos y demás casas, de que se compone el ámbito de dicho mapa.]",
+      "issued": "[1763]",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/3af%2Fimage-spanishmap-a24af9da-0ed0-4709-b30c-6ba591d966c3.jp2",
+      "abstract": [
+        "This circa 1763 manuscript map created by Frenchman Pierre Tamoineau, a deserter from Arkansas Post, suggests that he ranged widely before appearing at presidio San Sabá. It shows the presidios of San Sabá, San Antonio de Béjar and los Adaes; their associated missions; indigenous settlements of the Taovayas, Tawakonis, Yscani, Cadohadachos; French outposts (like New Orleans); roads and rivers in the border area between French Louisiana and Spanish Texas. When Tamoineau arrived at San Sabá, presidio commander Felipe Rábago y Terán insisted that he provide information about the Norteños (primarily Taovaya Wichitas). Tamoineau's knowledge of French trading networks and outposts would have been valuable given the competition between the French and Spanish for influence in this contact zone. Acquired with support from the Louise and Floyd Chapman Endowment for Texas History, the Dan & Barbara Clinton '52 Endowed Challenge Grant, the Edelmiro & Alicia Muñiz '67 Endowment for Excellence, and The Hamill Foundation, Houston, Texas."
+      ],
+      "spotlightId": "1c1700b83ab78e1f1a6d2490bf2a5412"
+    },
+    "d66621a8-79ef-46b8-9b6c-8e01081ecde9": {
+      "title": "An account of expeditions to the sources of the Mississippi and through the western parts of Louisiana, to the sources of the Arkansaw, Kans, La Platte, and Pierre Jaun, rivers: performed by order of the government of the United States during the years 1805, 1806, and 1807...",
+      "issued": "1810",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/5d9%2Fimage-1294478-1-179371b5-b156-4be8-8a1e-330bddf71ad6.jp2",
+      "abstract": [
+        "Published in 1810, this narrative describes Pike’s two explorations of the recently acquired Louisiana territory, in 1805 and 1806-7; he was also assigned to determine the extent of Spanish control in this contested, though sparsely populated, area. On Pike's second expedition, 1806-1807, he was assigned to explore the headwaters of the Arkansas River, then proceed south and descend the Red River from its source. When the Spanish took Pike and his men into custody, Pike was able to observe many areas in New Mexico, Chihuahua, and Texas. His Account created interest in the Southwest and stimulated a colonizing impulse for Texas. The maps were the first to exhibit a geographic knowledge of the Southwest based on first-hand exploration and are considered milestones in the mapping of the American West. Pike provides many descriptions of Texas as a whole, and his accounts of the colonial government revealed New Spain's difficulty maintaining control of the sparsely settled northern provinces bordering the Louisiana Territory."
+      ],
+      "spotlightId": "be6662d230e5c4043b9f1dd0fcf6432b"
+    },
+    "7e7b3a8a-52f6-45c0-8539-3d03820e4ead": {
+      "title": "Topographical Map of the Road From Fort Smith, Arks. to Santa Fe, N.M. and from Donna Ana N.M. to Fort Smith: made by the order of Bvt. Grig Gen. M. Arbuckles, U.S.A. by Capt. R.B. Macy, 5th U.S. Inf.",
+      "issued": "1850",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/bbe%2Fimage-5966676-27c9cf7a-5332-407e-81a6-8af4024d8bd0.jp2",
+      "abstract": [
+        "For those traversing the area between key locations in New Mexico and Arkansas, this comprehensive topographical and hydrological map demarcates strategic routes: the area along the Red and Canadian Rivers; two major routes from Fort Smith to Santa Fe; several other paths and indigenous trails including those used by the Apaches and Comanches; and various tribal lands. Marcy’s route west clung to the southern bank of the Canadian river and returns crossing the Pecos, Brazos, and Red Rivers. The geography of the portion of Texas lying south of the road was taken from J. de Cordova’s Map of Texas. It includes a very early identification of Dallas and Ft. Worth along the Trinity River. Acquired with the support of the Jefferson and Martha Dykes Endowment."
+      ],
+      "spotlightId": "403a65ffad9ea9a35ae6959b55b85ca2"
+    },
+    "0f0896bc-6871-4e89-b67b-5585434e3434": {
+      "title": "A new map of Mexico and adjacent provinces",
+      "issued": "1810",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/ffd%2Fimage-5879398-a-a4213c9c-e2aa-4012-acfb-a44671eb4f9d.jp2",
+      "abstract": [
+        "This map covers the Southwestern United States from the Mississippi River to southern California. It was the first large scale map to convey the findings of Zebulon Pike and Alexander von Humboldt. Though Humboldt accused Arrowsmith, with some basis, of plagiarism. Arrowsmith’s map greatly improved on Humboldt’s work, especially in the depiction of Texas and the areas of the Brazos and Guadalupe Rivers. The map depicts the Texas-Louisiana boundary along the Mermeto (Mermentau) River, respecting the formal Spanish position as reported by Humboldt. The Mermentau is about one hundred miles east of the mouth of the Sabine, or well into Louisiana. Later, a second state of the map was issued showing an altered border shifted further west and north, running along the Sabine and Red Rivers, as accepted by both the United States and Spain in the Adam-Onís Treaty of 1819. The insets are Valley of Mexico, Vera Cruz, and Acapulco."
+      ],
+      "spotlightId": "ff9a6fd5fd319788e959bd5fdb294851"
+    },
+    "45b4f069-68ab-4fc8-8388-df6d721aa084": {
+      "title": "The civil engineers's pocket-book, of mensuration, trigonometry, surveying, hydraulics ... [etc.]: in addition to which the elucidation of certain important principles of construction is made in a more simple manner than heretofore",
+      "issued": "1886",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/fb6%2Fimage-3106095-1-4d2e2cb5-a0f1-48dc-8c22-dc71dfe8502e.jp2",
+      "abstract": [
+        "Known as the “engineer’s bible,” Trautwine’s Pocket-book was published in multiple editions throughout the 19th and 20th Centuries. The work covers the broad range of subjects important in the field of engineering and includes a section on surveying that provides detailed information on survey methods and equipment, accompanied by illustrations and tables."
+      ],
+      "spotlightId": "c0414c15bc1f50c135cb8570859c9b21"
+    },
+    "45d01db3-743f-427f-a460-6ac0b95515d8": {
+      "title": "Instructions for range surveys as formulated by the Inter-Agency Range Survey Committee and adopted by the Western Range Survey Conference, April 24, 1937",
+      "issued": "1937",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/934%2Fimage-5545032-1-60b0858e-0e18-47da-a6e9-ae4df9bef13a.jp2",
+      "abstract": [
+        "In the wake of the Dust Bowl, grasslands research tools like this were used in range land surveys to estimate herbage cover or density and characteristics of grasses on lands that had been heavily grazed and where perennial grasses were covered with wind-deposited soil."
+      ],
+      "spotlightId": "038bb0a4afed895427101d22694abc58"
+    },
+    "dd0281e8-1775-4b73-b083-e53bea5dce62": {
+      "title": "Messico e Guatimala",
+      "issued": "1845",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/b91%2Fimage-00004563015-d0a6e6e6-f997-48e6-8107-922c8a3355bf.jp2",
+      "abstract": [
+        "The Republic of Texas is prominent in this rare Italian imprint of a Duvotenay map. Texas is shown in the classic “heart shape,” mirroring the boundaries present on Stephen F. Austin’s Map of Texas. Mexico is shown in control of the Southwest and California. Central America is labeled as Guatemala. Honduras and Nicaragua are also named. Topographical features are shown, along with major cities, towns, and waterways."
+      ],
+      "spotlightId": "a4c989c33aa3727b85b394d2ba1f4761"
+    },
+    "01d9b8c9-c93c-4e2d-bde4-dee1939d09d8": {
+      "title": "Holdings: Reports of the Secretary of War: with reconnaissance of routes from San Antonio to El Paso.",
+      "issued": "1850",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/ff0%2Fimage-444582-1-15fc9467-7388-4000-8107-9a3e6061cfff.jp2",
+      "abstract": [
+        "These reports provide important documentation of the 1849-50 expedition headed by Captain R. B. Marcy, which opened travel and trade routes to West Texas and New Mexico from Ft. Smith, Arkansas and encouraged settlement. In addition to containing Marcy's report on the route from Ft. Smith to Santa Fe, it includes plates of Native Americans, maps, and geologic and topographic features."
+      ],
+      "spotlightId": "c145f8f1e0f65354c6a3c3ef0d9e634b"
+    },
+    "76a4652e-a54e-46c9-903b-7fd52224c7dd": {
+      "title": "A treatise of practical surveying",
+      "issued": "1798",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/44d%2Fimage-14311-1-cce615a0-f207-4162-a88c-6d53af289472.jp2",
+      "abstract": [
+        "Gibson’s A Treatise of Practical Surveying standardized surveyors’ practices used in Britain’s American colonies by serving as a definitive guide to surveying property. The work is exhaustive and covers the geometric principles involved details on the different surveying methods, etc. It is known that Thomas Jefferson made use of Gibson’s work; Jefferson’s copy is now in the Library of Congress."
+      ],
+      "spotlightId": "d771c55984355dad1035475d80e67c05"
+    },
+    "f5476516-eb1d-460e-a68c-76a4926bc5f6": {
+      "title": "Report on the United States and Mexican boundary survey ; made under the direction of the secretary of the Interior",
+      "issued": "1857",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/338%2Fimage-776519-1-4e2777b1-ae5c-4d5f-9681-e7f6bd6f17eb.jp2",
+      "abstract": [
+        "Emory’s incredibly thorough report on government explorations in the Southwest includes, along with extensive text, illustrations of biological and geological discoveries, anthropological studies of the Mexican and Native American populations, and landscape illustrations showing views across the border from diverse locations and varying perspectives. The accounts were important in noting that the deserts of the southwest were not an agrarian paradise. Emory's own contribution to the Report is cartographic; as the Commission's chief astronomer, he had made most of the several thousand observations that were incorporated into the maps, which helped to settled boundary questions that cleared the way for railroads."
+      ],
+      "spotlightId": "1c2e65abe6e27eb094fc6e8eca1c2c70"
+    },
+    "7db26160-1873-4960-8ca8-5e421be35b6e": {
+      "title": "Libro mui curioso en que seda noticia, y se explica claramente el modo de observar y lo que deve hacer el Medidor antes de la vista de Ojos y su medida El qual Libro sirve para el uso, y recreo honesto de el S.or Dn. Joseph Antonio Tarelo. Por la gracia de Dios. Labrador-climaterico, y mui inteligente en todas Facultades",
+      "issued": "1797",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/5f2%2Fimage-5346726-1-d6a7bdd4-18fc-4cc9-b23c-94031f5b6f00.jp2",
+      "abstract": [
+        "Translated into Spanish by a native of New Spain, this manuscript book is a manual on land measuring methods. Its many tables and diagrams cover both New World methods of surveying and estimating land (caballeria de tierra), as well as the proper tools and terminology. This text gives critical insight into civic planning in New Spain."
+      ],
+      "spotlightId": "9145ac067620fc6e3197ad4d666eae70"
+    },
+    "dc559b29-ba90-44a0-b52d-76d7be22d7ea": {
+      "title": "A treatise on surveying: containing the theory and practice, to which is prefixed a perspicuous system of plane trigonometry : the whole clearly demonstrated and illustrated by a large number of appropriate examples, particularly adapted to the use of schools",
+      "issued": "1846",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/eae%2Fimage-778005-1-7ccc8dc2-c425-4c44-bdba-bc4450ca1ddf.jp2",
+      "abstract": [
+        "Published as a textbook, Gummere’s A Treatise on Surveying provides students of surveying with application-based examples followed by problems to assess the student’s learning. Solutions to the problems are not included in the work, but they could be purchased separately from the publisher; the answer key was published in 1837 as a separate text. Detailed illustrations of surveying equipment accompany the text."
+      ],
+      "spotlightId": "58cf8fa5a31daf3f28269e43e8f72dd6"
+    },
+    "57f730c7-bb98-467c-819f-26ddace7b366": {
+      "title": "Portulano de la America Setentrional: dividido en quatro partes",
+      "issued": "1809",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/b97%2Fimage-5838372-1-35193051-8826-448c-a4d3-8bdf28d6e2dd.jp2",
+      "abstract": [
+        "This atlas of more than 100 New World Spanish harbors includes charts for two Texan ports: Galveston Bay and San Bernardo Bay (present day Matagorda Bay). The maps show harbor soundings, coastal elevations, and names of capes; points, islands, structures of port cities; and other geographical points of interest. This was the first time a significant corpus of maps of the North American colonies was issued by Spain."
+      ],
+      "spotlightId": "124b7436eacd80b18c02b86465cf27ff"
+    },
+    "a53b3c7f-9e0c-46ef-ad00-eeb458253328": {
+      "title": "Manuscript journal of maps: Surveying Texas and New Mexico, by E.A. Baue",
+      "issued": "1873-1882",
+      "image": "https://digitalcollections.library.tamu.edu/iiif/2/58b%2Fimage-baue-map-03a8f03a-3331-425c-9ca9-e146ef86ee23.jp2",
+      "abstract": [
+        "E. A. Bode enlisted in the U.S. Army in 1877 and served in the 16th Infantry on the Southern Plains and Southwest, recording his experiences in this journal. Among his vivid descriptions of flora, fauna, and landscapes are hand drawn contour maps of Texas and New Mexico, in this case the El Paso area."
+      ],
+      "spotlightId": "bdd5754b95733f6c654332ef530fbb69"
+    }
+  }
+}

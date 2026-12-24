@@ -6,7 +6,8 @@
   "main": "app/scripts/canopy-build.mjs",
   "scripts": {
     "build": "tsx app/scripts/canopy-build.mts && node app/scripts/patch-base-path.mjs",
-    "dev": "DEV_ONCE=1 tsx app/scripts/canopy-build.mts && node app/scripts/patch-base-path.mjs && tsx app/scripts/canopy-build.mts"
+    "dev": "DEV_ONCE=1 tsx app/scripts/canopy-build.mts && node app/scripts/patch-base-path.mjs && tsx app/scripts/canopy-build.mts",
+    "build:exhibits": "CANOPY_BASE_URL=https://exhibits.library.tamu.edu/canopy-charting-texas CANOPY_BASE_PATH=/canopy-charting-texas npm run build"
   },
   "dependencies": {
     "@canopy-iiif/app": "^2.0.3",
